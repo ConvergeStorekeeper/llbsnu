@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Runtime artifacts produced by the example scripts — never commit these.
+*.log
+clean_extraction.md
+energy_price_data.csv
